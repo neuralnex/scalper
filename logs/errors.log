@@ -1,0 +1,241 @@
+2026-01-08 08:34:07,556 - ERROR - WEBSOCKET_START: Failed to start WebSocket: 'NoneType' object has no attribute 'send'
+2026-01-08 08:34:12,589 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:34:12).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:34:19,229 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:34:19).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:34:25,791 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:34:25).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:34:32,336 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:34:32).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:34:38,925 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:34:38).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:34:45,531 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:34:45).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:34:52,116 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:34:52).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:34:58,727 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:34:58).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:35:05,343 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:35:05).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:35:12,672 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:35:12).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:35:19,332 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:35:19).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:35:28,860 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:35:28).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:35:35,409 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:35:35).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:35:41,937 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:35:41).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:35:48,456 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:35:48).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:35:55,276 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:35:55).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:36:01,846 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:36:01).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:36:08,368 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:36:08).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:36:15,048 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:36:15).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:36:21,919 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:36:21).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:36:28,439 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:36:28).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:36:34,976 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:36:34).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:36:41,540 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:36:41).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:36:48,068 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:36:48).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:36:54,593 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:36:54).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:37:01,148 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:37:01).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:37:07,681 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:37:07).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:37:14,180 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:37:14).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:37:20,706 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:37:20).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:37:27,277 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:37:27).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:37:33,795 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:37:33).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:37:38,993 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:37:38).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:37:40,377 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:37:40).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:37:45,565 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:37:45).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:37:46,986 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:37:46).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:37:52,709 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:37:52).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:37:53,526 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:37:53).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:37:59,349 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:37:59).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:38:00,095 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:38:00).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:38:05,892 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:38:05).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:38:06,687 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:38:06).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:38:12,478 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:38:12).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:38:13,349 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:38:13).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:38:19,573 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:38:19).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:38:20,395 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:38:20).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:38:26,178 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:38:26).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:38:26,976 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:38:26).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:38:32,722 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:38:32).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:38:33,526 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:38:33).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:38:39,332 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:38:39).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:38:40,099 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:38:40).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:38:45,994 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:38:45).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:38:46,691 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:38:46).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:38:52,626 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:38:52).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:38:53,552 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:38:53).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:38:59,186 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:38:59).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:39:00,123 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:39:00).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:39:05,847 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:39:05).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:39:06,742 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:39:06).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:39:12,351 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:39:12).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:39:13,238 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:39:13).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:39:18,856 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:39:18).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:39:19,812 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:39:19).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:39:25,602 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:39:25).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:39:26,333 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:39:26).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:39:32,309 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:39:32).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:39:32,992 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:39:32).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:39:38,808 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:39:38).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:39:39,878 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:39:39).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:39:45,492 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:39:45).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:39:46,402 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:39:46).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:39:52,342 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:39:52).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:39:52,896 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:39:52).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:39:59,328 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:39:59).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:39:59,702 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:39:59).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:40:05,835 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:40:05).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:40:06,262 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:40:06).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:40:12,407 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:40:12).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:40:12,801 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:40:12).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:40:18,963 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:40:18).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:40:19,325 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:40:19).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:40:25,470 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:40:25).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:40:25,835 - ERROR - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:40:25).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 09:18:16,857 - ERROR - POSITION_CHECK: Error checking positions: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/position/list?category=linear (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7fa8c7dadbe0>: Failed to resolve 'api.bybit.com' ([Errno -3] Temporary failure in name resolution)"))
+2026-01-08 09:18:17,152 - ERROR - POSITION_CHECK: Error checking positions: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/position/list?category=linear (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f87b3572900>: Failed to resolve 'api.bybit.com' ([Errno -3] Temporary failure in name resolution)"))
+2026-01-08 09:18:27,355 - ERROR - POSITION_CHECK: Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:18:27).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 09:18:27,775 - ERROR - POSITION_CHECK: Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:18:27).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 09:18:33,629 - ERROR - POSITION_CHECK: Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:18:33).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 09:18:34,384 - ERROR - POSITION_CHECK: Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:18:34).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 09:18:39,888 - ERROR - POSITION_CHECK: Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:18:39).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 09:18:40,635 - ERROR - POSITION_CHECK: Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:18:40).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 09:18:46,160 - ERROR - POSITION_CHECK: Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:18:46).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 09:18:46,923 - ERROR - POSITION_CHECK: Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:18:46).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 09:18:52,447 - ERROR - POSITION_CHECK: Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:18:52).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 09:18:53,247 - ERROR - POSITION_CHECK: Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:18:53).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 09:18:58,713 - ERROR - POSITION_CHECK: Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:18:58).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 09:18:59,869 - ERROR - POSITION_CHECK: Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:18:59).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 09:19:04,983 - ERROR - POSITION_CHECK: Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:19:04).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 09:19:06,149 - ERROR - POSITION_CHECK: Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:19:06).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 09:19:11,307 - ERROR - POSITION_CHECK: Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:19:11).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 09:19:12,464 - ERROR - POSITION_CHECK: Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:19:12).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 09:19:17,567 - ERROR - POSITION_CHECK: Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:19:17).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 09:19:18,735 - ERROR - POSITION_CHECK: Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:19:18).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 09:19:23,898 - ERROR - POSITION_CHECK: Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:19:23).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 09:19:25,033 - ERROR - POSITION_CHECK: Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:19:25).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 09:19:30,217 - ERROR - POSITION_CHECK: Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:19:30).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 09:19:31,983 - ERROR - POSITION_CHECK: Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:19:31).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 09:19:36,549 - ERROR - POSITION_CHECK: Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:19:36).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 09:19:38,289 - ERROR - POSITION_CHECK: Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:19:38).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 09:19:42,883 - ERROR - POSITION_CHECK: Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:19:42).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 09:19:44,959 - ERROR - POSITION_CHECK: Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:19:44).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 09:19:49,179 - ERROR - POSITION_CHECK: Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:19:49).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 09:19:51,268 - ERROR - POSITION_CHECK: Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:19:51).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 09:19:56,099 - ERROR - POSITION_CHECK: Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:19:56).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 09:19:57,589 - ERROR - POSITION_CHECK: Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:19:57).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 09:20:02,381 - ERROR - POSITION_CHECK: Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:20:02).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 09:20:03,854 - ERROR - POSITION_CHECK: Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:20:03).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 09:20:08,654 - ERROR - POSITION_CHECK: Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:20:08).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 09:20:10,120 - ERROR - POSITION_CHECK: Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:20:10).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 09:20:15,315 - ERROR - POSITION_CHECK: Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:20:15).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 09:20:16,417 - ERROR - POSITION_CHECK: Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:20:16).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.

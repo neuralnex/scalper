@@ -1,0 +1,18 @@
+trading:
+  leverage: 20
+  tp_percent: 0.025
+  sl_percent: 0.01
+  trailing_tp: true
+
+strategy:
+  interval: "1"
+  rsi_period: 14
+  ema_fast: 9
+  ema_slow: 21
+
+risk:
+  risk_per_trade: 0.02
+
+telegram:
+  enabled: true
+  hf_spaces_disabled: true

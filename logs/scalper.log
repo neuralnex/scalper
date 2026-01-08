@@ -1,0 +1,512 @@
+2026-01-08 08:34:03,664 - scalper - INFO - log:205 - 🚀 Starting Bybit Scalping Bot v1.0.0
+2026-01-08 08:34:03,664 - scalper - INFO - log:205 - 📊 Trading pairs: BTCUSDT, ETHUSDT, SOLUSDT
+2026-01-08 08:34:03,664 - scalper - INFO - log:205 - ⚙️  Leverage: 20x
+2026-01-08 08:34:03,665 - scalper - INFO - log:205 - 🎯 Take Profit: 2.5%
+2026-01-08 08:34:03,665 - scalper - INFO - log:205 - 🛡️  Stop Loss: 1.0%
+2026-01-08 08:34:05,536 - scalper - INFO - log:205 - ✅ Exchange client initialized
+2026-01-08 08:34:05,542 - scalper - INFO - log:205 - ✅ Data engine initialized
+2026-01-08 08:34:05,547 - scalper - INFO - log:205 - ✅ Trading strategy initialized
+2026-01-08 08:34:05,550 - scalper - INFO - log:205 - ✅ Risk manager initialized
+2026-01-08 08:34:05,553 - scalper - INFO - log:205 - ✅ Trade monitor initialized
+2026-01-08 08:34:05,554 - scalper - INFO - log:205 - ✅ WebSocket client initialized
+2026-01-08 08:34:07,556 - scalper - ERROR - log_error:125 - WEBSOCKET_START: Failed to start WebSocket: 'NoneType' object has no attribute 'send'
+2026-01-08 08:34:07,556 - scalper - INFO - log:205 - ▶️  Bot is now active and monitoring markets
+2026-01-08 08:34:07,556 - scalper - INFO - log:205 - 🚀 Starting trade monitoring loop
+2026-01-08 08:34:12,214 - scalper - INFO - log:205 - 🛑 Shutdown signal received
+2026-01-08 08:34:12,589 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:34:12).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:34:12,972 - scalper - INFO - log:205 - ⚠️  Low price buffer for BTCUSDT: 0 points
+2026-01-08 08:34:12,973 - scalper - INFO - log:205 - ⚠️  Low price buffer for ETHUSDT: 0 points
+2026-01-08 08:34:12,973 - scalper - INFO - log:205 - ⚠️  Low price buffer for SOLUSDT: 0 points
+2026-01-08 08:34:19,229 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:34:19).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:34:19,633 - scalper - INFO - log:205 - ⚠️  Low price buffer for BTCUSDT: 0 points
+2026-01-08 08:34:19,633 - scalper - INFO - log:205 - ⚠️  Low price buffer for ETHUSDT: 0 points
+2026-01-08 08:34:19,633 - scalper - INFO - log:205 - ⚠️  Low price buffer for SOLUSDT: 0 points
+2026-01-08 08:34:25,791 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:34:25).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:34:26,166 - scalper - INFO - log:205 - ⚠️  Low price buffer for BTCUSDT: 0 points
+2026-01-08 08:34:26,168 - scalper - INFO - log:205 - ⚠️  Low price buffer for ETHUSDT: 0 points
+2026-01-08 08:34:26,169 - scalper - INFO - log:205 - ⚠️  Low price buffer for SOLUSDT: 0 points
+2026-01-08 08:34:32,336 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:34:32).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:34:32,720 - scalper - INFO - log:205 - ⚠️  Low price buffer for BTCUSDT: 0 points
+2026-01-08 08:34:32,721 - scalper - INFO - log:205 - ⚠️  Low price buffer for ETHUSDT: 0 points
+2026-01-08 08:34:32,721 - scalper - INFO - log:205 - ⚠️  Low price buffer for SOLUSDT: 0 points
+2026-01-08 08:34:38,925 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:34:38).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:34:39,304 - scalper - INFO - log:205 - ⚠️  Low price buffer for BTCUSDT: 0 points
+2026-01-08 08:34:39,304 - scalper - INFO - log:205 - ⚠️  Low price buffer for ETHUSDT: 0 points
+2026-01-08 08:34:39,305 - scalper - INFO - log:205 - ⚠️  Low price buffer for SOLUSDT: 0 points
+2026-01-08 08:34:45,531 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:34:45).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:34:45,939 - scalper - INFO - log:205 - ⚠️  Low price buffer for BTCUSDT: 0 points
+2026-01-08 08:34:45,942 - scalper - INFO - log:205 - ⚠️  Low price buffer for ETHUSDT: 0 points
+2026-01-08 08:34:45,944 - scalper - INFO - log:205 - ⚠️  Low price buffer for SOLUSDT: 0 points
+2026-01-08 08:34:52,116 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:34:52).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:34:52,509 - scalper - INFO - log:205 - ⚠️  Low price buffer for BTCUSDT: 0 points
+2026-01-08 08:34:52,510 - scalper - INFO - log:205 - ⚠️  Low price buffer for ETHUSDT: 0 points
+2026-01-08 08:34:52,510 - scalper - INFO - log:205 - ⚠️  Low price buffer for SOLUSDT: 0 points
+2026-01-08 08:34:58,727 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:34:58).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:34:59,145 - scalper - INFO - log:205 - ⚠️  Low price buffer for BTCUSDT: 0 points
+2026-01-08 08:34:59,146 - scalper - INFO - log:205 - ⚠️  Low price buffer for ETHUSDT: 0 points
+2026-01-08 08:34:59,146 - scalper - INFO - log:205 - ⚠️  Low price buffer for SOLUSDT: 0 points
+2026-01-08 08:35:05,343 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:35:05).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:35:06,035 - scalper - INFO - log:205 - ⚠️  Low price buffer for BTCUSDT: 0 points
+2026-01-08 08:35:06,037 - scalper - INFO - log:205 - ⚠️  Low price buffer for ETHUSDT: 0 points
+2026-01-08 08:35:06,038 - scalper - INFO - log:205 - ⚠️  Low price buffer for SOLUSDT: 0 points
+2026-01-08 08:35:12,672 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:35:12).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:35:13,089 - scalper - INFO - log:205 - ⚠️  Low price buffer for BTCUSDT: 0 points
+2026-01-08 08:35:13,089 - scalper - INFO - log:205 - ⚠️  Low price buffer for ETHUSDT: 0 points
+2026-01-08 08:35:13,090 - scalper - INFO - log:205 - ⚠️  Low price buffer for SOLUSDT: 0 points
+2026-01-08 08:35:19,332 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:35:19).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:35:19,743 - scalper - INFO - log:205 - ⚠️  Low price buffer for BTCUSDT: 0 points
+2026-01-08 08:35:19,743 - scalper - INFO - log:205 - ⚠️  Low price buffer for ETHUSDT: 0 points
+2026-01-08 08:35:19,744 - scalper - INFO - log:205 - ⚠️  Low price buffer for SOLUSDT: 0 points
+2026-01-08 08:35:28,860 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:35:28).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:35:29,262 - scalper - INFO - log:205 - ⚠️  Low price buffer for BTCUSDT: 0 points
+2026-01-08 08:35:29,262 - scalper - INFO - log:205 - ⚠️  Low price buffer for ETHUSDT: 0 points
+2026-01-08 08:35:29,262 - scalper - INFO - log:205 - ⚠️  Low price buffer for SOLUSDT: 0 points
+2026-01-08 08:35:35,409 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:35:35).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:35:35,769 - scalper - INFO - log:205 - ⚠️  Low price buffer for BTCUSDT: 0 points
+2026-01-08 08:35:35,770 - scalper - INFO - log:205 - ⚠️  Low price buffer for ETHUSDT: 0 points
+2026-01-08 08:35:35,770 - scalper - INFO - log:205 - ⚠️  Low price buffer for SOLUSDT: 0 points
+2026-01-08 08:35:41,937 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:35:41).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:35:42,304 - scalper - INFO - log:205 - ⚠️  Low price buffer for BTCUSDT: 0 points
+2026-01-08 08:35:42,304 - scalper - INFO - log:205 - ⚠️  Low price buffer for ETHUSDT: 0 points
+2026-01-08 08:35:42,304 - scalper - INFO - log:205 - ⚠️  Low price buffer for SOLUSDT: 0 points
+2026-01-08 08:35:48,456 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:35:48).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:35:49,140 - scalper - INFO - log:205 - ⚠️  Low price buffer for BTCUSDT: 0 points
+2026-01-08 08:35:49,140 - scalper - INFO - log:205 - ⚠️  Low price buffer for ETHUSDT: 0 points
+2026-01-08 08:35:49,140 - scalper - INFO - log:205 - ⚠️  Low price buffer for SOLUSDT: 0 points
+2026-01-08 08:35:55,276 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:35:55).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:35:55,667 - scalper - INFO - log:205 - ⚠️  Low price buffer for BTCUSDT: 0 points
+2026-01-08 08:35:55,667 - scalper - INFO - log:205 - ⚠️  Low price buffer for ETHUSDT: 0 points
+2026-01-08 08:35:55,667 - scalper - INFO - log:205 - ⚠️  Low price buffer for SOLUSDT: 0 points
+2026-01-08 08:36:01,846 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:36:01).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:36:02,251 - scalper - INFO - log:205 - ⚠️  Low price buffer for BTCUSDT: 0 points
+2026-01-08 08:36:02,252 - scalper - INFO - log:205 - ⚠️  Low price buffer for ETHUSDT: 0 points
+2026-01-08 08:36:02,252 - scalper - INFO - log:205 - ⚠️  Low price buffer for SOLUSDT: 0 points
+2026-01-08 08:36:08,368 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:36:08).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:36:08,763 - scalper - INFO - log:205 - ⚠️  Low price buffer for BTCUSDT: 0 points
+2026-01-08 08:36:08,763 - scalper - INFO - log:205 - ⚠️  Low price buffer for ETHUSDT: 0 points
+2026-01-08 08:36:08,763 - scalper - INFO - log:205 - ⚠️  Low price buffer for SOLUSDT: 0 points
+2026-01-08 08:36:15,048 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:36:15).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:36:15,426 - scalper - INFO - log:205 - ⚠️  Low price buffer for BTCUSDT: 0 points
+2026-01-08 08:36:15,427 - scalper - INFO - log:205 - ⚠️  Low price buffer for ETHUSDT: 0 points
+2026-01-08 08:36:15,427 - scalper - INFO - log:205 - ⚠️  Low price buffer for SOLUSDT: 0 points
+2026-01-08 08:36:21,919 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:36:21).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:36:22,283 - scalper - INFO - log:205 - ⚠️  Low price buffer for BTCUSDT: 0 points
+2026-01-08 08:36:22,283 - scalper - INFO - log:205 - ⚠️  Low price buffer for ETHUSDT: 0 points
+2026-01-08 08:36:22,283 - scalper - INFO - log:205 - ⚠️  Low price buffer for SOLUSDT: 0 points
+2026-01-08 08:36:28,439 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:36:28).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:36:28,820 - scalper - INFO - log:205 - ⚠️  Low price buffer for BTCUSDT: 0 points
+2026-01-08 08:36:28,820 - scalper - INFO - log:205 - ⚠️  Low price buffer for ETHUSDT: 0 points
+2026-01-08 08:36:28,820 - scalper - INFO - log:205 - ⚠️  Low price buffer for SOLUSDT: 0 points
+2026-01-08 08:36:34,976 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:36:34).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:36:35,344 - scalper - INFO - log:205 - ⚠️  Low price buffer for BTCUSDT: 0 points
+2026-01-08 08:36:35,344 - scalper - INFO - log:205 - ⚠️  Low price buffer for ETHUSDT: 0 points
+2026-01-08 08:36:35,344 - scalper - INFO - log:205 - ⚠️  Low price buffer for SOLUSDT: 0 points
+2026-01-08 08:36:41,540 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:36:41).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:36:41,923 - scalper - INFO - log:205 - ⚠️  Low price buffer for BTCUSDT: 0 points
+2026-01-08 08:36:41,924 - scalper - INFO - log:205 - ⚠️  Low price buffer for ETHUSDT: 0 points
+2026-01-08 08:36:41,924 - scalper - INFO - log:205 - ⚠️  Low price buffer for SOLUSDT: 0 points
+2026-01-08 08:36:48,068 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:36:48).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:36:48,446 - scalper - INFO - log:205 - ⚠️  Low price buffer for BTCUSDT: 0 points
+2026-01-08 08:36:48,446 - scalper - INFO - log:205 - ⚠️  Low price buffer for ETHUSDT: 0 points
+2026-01-08 08:36:48,446 - scalper - INFO - log:205 - ⚠️  Low price buffer for SOLUSDT: 0 points
+2026-01-08 08:36:54,593 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:36:54).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:36:54,964 - scalper - INFO - log:205 - ⚠️  Low price buffer for BTCUSDT: 0 points
+2026-01-08 08:36:54,965 - scalper - INFO - log:205 - ⚠️  Low price buffer for ETHUSDT: 0 points
+2026-01-08 08:36:54,965 - scalper - INFO - log:205 - ⚠️  Low price buffer for SOLUSDT: 0 points
+2026-01-08 08:37:01,148 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:37:01).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:37:01,533 - scalper - INFO - log:205 - ⚠️  Low price buffer for BTCUSDT: 0 points
+2026-01-08 08:37:01,534 - scalper - INFO - log:205 - ⚠️  Low price buffer for ETHUSDT: 0 points
+2026-01-08 08:37:01,534 - scalper - INFO - log:205 - ⚠️  Low price buffer for SOLUSDT: 0 points
+2026-01-08 08:37:07,681 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:37:07).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:37:08,058 - scalper - INFO - log:205 - ⚠️  Low price buffer for BTCUSDT: 0 points
+2026-01-08 08:37:08,059 - scalper - INFO - log:205 - ⚠️  Low price buffer for ETHUSDT: 0 points
+2026-01-08 08:37:08,059 - scalper - INFO - log:205 - ⚠️  Low price buffer for SOLUSDT: 0 points
+2026-01-08 08:37:14,180 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:37:14).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:37:14,563 - scalper - INFO - log:205 - ⚠️  Low price buffer for BTCUSDT: 0 points
+2026-01-08 08:37:14,563 - scalper - INFO - log:205 - ⚠️  Low price buffer for ETHUSDT: 0 points
+2026-01-08 08:37:14,563 - scalper - INFO - log:205 - ⚠️  Low price buffer for SOLUSDT: 0 points
+2026-01-08 08:37:20,706 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:37:20).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:37:21,084 - scalper - INFO - log:205 - ⚠️  Low price buffer for BTCUSDT: 0 points
+2026-01-08 08:37:21,084 - scalper - INFO - log:205 - ⚠️  Low price buffer for ETHUSDT: 0 points
+2026-01-08 08:37:21,084 - scalper - INFO - log:205 - ⚠️  Low price buffer for SOLUSDT: 0 points
+2026-01-08 08:37:27,277 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:37:27).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:37:27,643 - scalper - INFO - log:205 - ⚠️  Low price buffer for BTCUSDT: 0 points
+2026-01-08 08:37:27,644 - scalper - INFO - log:205 - ⚠️  Low price buffer for ETHUSDT: 0 points
+2026-01-08 08:37:27,644 - scalper - INFO - log:205 - ⚠️  Low price buffer for SOLUSDT: 0 points
+2026-01-08 08:37:31,042 - scalper - INFO - log:205 - 🚀 Starting Bybit Scalping Bot v1.0.0
+2026-01-08 08:37:31,043 - scalper - INFO - log:205 - 📊 Trading pairs: BTCUSDT, ETHUSDT, SOLUSDT
+2026-01-08 08:37:31,043 - scalper - INFO - log:205 - ⚙️  Leverage: 20x
+2026-01-08 08:37:31,043 - scalper - INFO - log:205 - 🎯 Take Profit: 2.5%
+2026-01-08 08:37:31,043 - scalper - INFO - log:205 - 🛡️  Stop Loss: 1.0%
+2026-01-08 08:37:32,181 - scalper - INFO - log:205 - ✅ Exchange client initialized
+2026-01-08 08:37:32,187 - scalper - INFO - log:205 - ✅ Data engine initialized
+2026-01-08 08:37:32,191 - scalper - INFO - log:205 - ✅ Trading strategy initialized
+2026-01-08 08:37:32,194 - scalper - INFO - log:205 - ✅ Risk manager initialized
+2026-01-08 08:37:32,196 - scalper - INFO - log:205 - ✅ Trade monitor initialized
+2026-01-08 08:37:32,199 - scalper - INFO - log:205 - ✅ WebSocket client initialized
+2026-01-08 08:37:33,795 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:37:33).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:37:34,168 - scalper - INFO - log:205 - ⚠️  Low price buffer for BTCUSDT: 0 points
+2026-01-08 08:37:34,168 - scalper - INFO - log:205 - ⚠️  Low price buffer for ETHUSDT: 0 points
+2026-01-08 08:37:34,168 - scalper - INFO - log:205 - ⚠️  Low price buffer for SOLUSDT: 0 points
+2026-01-08 08:37:34,201 - scalper - INFO - log:205 - ✅ WebSocket subscriptions active
+2026-01-08 08:37:34,201 - scalper - INFO - log:205 - ▶️  Bot is now active and monitoring markets
+2026-01-08 08:37:34,202 - scalper - INFO - log:205 - 🚀 Starting trade monitoring loop
+2026-01-08 08:37:38,993 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:37:38).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:37:39,367 - scalper - INFO - log:205 - ⚠️  Low price buffer for BTCUSDT: 0 points
+2026-01-08 08:37:39,367 - scalper - INFO - log:205 - ⚠️  Low price buffer for ETHUSDT: 0 points
+2026-01-08 08:37:39,367 - scalper - INFO - log:205 - ⚠️  Low price buffer for SOLUSDT: 0 points
+2026-01-08 08:37:40,377 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:37:40).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:37:40,747 - scalper - INFO - log:205 - ⚠️  Low price buffer for BTCUSDT: 0 points
+2026-01-08 08:37:40,748 - scalper - INFO - log:205 - ⚠️  Low price buffer for ETHUSDT: 0 points
+2026-01-08 08:37:40,748 - scalper - INFO - log:205 - ⚠️  Low price buffer for SOLUSDT: 0 points
+2026-01-08 08:37:44,764 - scalper - INFO - log:205 - 🛑 Shutdown signal received
+2026-01-08 08:37:45,565 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:37:45).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:37:46,986 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:37:46).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:37:47,355 - scalper - INFO - log:205 - ⚠️  Low price buffer for BTCUSDT: 0 points
+2026-01-08 08:37:47,355 - scalper - INFO - log:205 - ⚠️  Low price buffer for ETHUSDT: 0 points
+2026-01-08 08:37:47,356 - scalper - INFO - log:205 - ⚠️  Low price buffer for SOLUSDT: 0 points
+2026-01-08 08:37:52,709 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:37:52).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:37:53,526 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:37:53).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:37:53,939 - scalper - INFO - log:205 - ⚠️  Low price buffer for BTCUSDT: 0 points
+2026-01-08 08:37:53,940 - scalper - INFO - log:205 - ⚠️  Low price buffer for ETHUSDT: 0 points
+2026-01-08 08:37:53,941 - scalper - INFO - log:205 - ⚠️  Low price buffer for SOLUSDT: 0 points
+2026-01-08 08:37:59,349 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:37:59).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:38:00,095 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:38:00).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:38:00,463 - scalper - INFO - log:205 - ⚠️  Low price buffer for BTCUSDT: 0 points
+2026-01-08 08:38:00,463 - scalper - INFO - log:205 - ⚠️  Low price buffer for ETHUSDT: 0 points
+2026-01-08 08:38:00,464 - scalper - INFO - log:205 - ⚠️  Low price buffer for SOLUSDT: 0 points
+2026-01-08 08:38:05,892 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:38:05).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:38:06,687 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:38:06).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:38:07,103 - scalper - INFO - log:205 - ⚠️  Low price buffer for BTCUSDT: 0 points
+2026-01-08 08:38:07,103 - scalper - INFO - log:205 - ⚠️  Low price buffer for ETHUSDT: 0 points
+2026-01-08 08:38:07,104 - scalper - INFO - log:205 - ⚠️  Low price buffer for SOLUSDT: 0 points
+2026-01-08 08:38:12,478 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:38:12).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:38:13,349 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:38:13).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:38:13,741 - scalper - INFO - log:205 - ⚠️  Low price buffer for BTCUSDT: 0 points
+2026-01-08 08:38:13,742 - scalper - INFO - log:205 - ⚠️  Low price buffer for ETHUSDT: 0 points
+2026-01-08 08:38:13,742 - scalper - INFO - log:205 - ⚠️  Low price buffer for SOLUSDT: 0 points
+2026-01-08 08:38:19,573 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:38:19).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:38:20,395 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:38:20).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:38:20,789 - scalper - INFO - log:205 - ⚠️  Low price buffer for BTCUSDT: 0 points
+2026-01-08 08:38:20,790 - scalper - INFO - log:205 - ⚠️  Low price buffer for ETHUSDT: 0 points
+2026-01-08 08:38:20,791 - scalper - INFO - log:205 - ⚠️  Low price buffer for SOLUSDT: 0 points
+2026-01-08 08:38:26,178 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:38:26).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:38:26,976 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:38:26).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:38:27,386 - scalper - INFO - log:205 - ⚠️  Low price buffer for BTCUSDT: 0 points
+2026-01-08 08:38:27,386 - scalper - INFO - log:205 - ⚠️  Low price buffer for ETHUSDT: 0 points
+2026-01-08 08:38:27,386 - scalper - INFO - log:205 - ⚠️  Low price buffer for SOLUSDT: 0 points
+2026-01-08 08:38:32,722 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:38:32).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:38:33,526 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:38:33).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:38:33,896 - scalper - INFO - log:205 - ⚠️  Low price buffer for BTCUSDT: 0 points
+2026-01-08 08:38:33,896 - scalper - INFO - log:205 - ⚠️  Low price buffer for ETHUSDT: 0 points
+2026-01-08 08:38:33,896 - scalper - INFO - log:205 - ⚠️  Low price buffer for SOLUSDT: 0 points
+2026-01-08 08:38:39,332 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:38:39).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:38:40,099 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:38:40).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:38:40,484 - scalper - INFO - log:205 - ⚠️  Low price buffer for BTCUSDT: 0 points
+2026-01-08 08:38:40,489 - scalper - INFO - log:205 - ⚠️  Low price buffer for ETHUSDT: 0 points
+2026-01-08 08:38:40,489 - scalper - INFO - log:205 - ⚠️  Low price buffer for SOLUSDT: 0 points
+2026-01-08 08:38:45,994 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:38:45).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:38:46,691 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:38:46).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:38:47,063 - scalper - INFO - log:205 - ⚠️  Low price buffer for BTCUSDT: 0 points
+2026-01-08 08:38:47,064 - scalper - INFO - log:205 - ⚠️  Low price buffer for ETHUSDT: 0 points
+2026-01-08 08:38:47,064 - scalper - INFO - log:205 - ⚠️  Low price buffer for SOLUSDT: 0 points
+2026-01-08 08:38:52,626 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:38:52).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:38:53,552 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:38:53).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:38:53,979 - scalper - INFO - log:205 - ⚠️  Low price buffer for BTCUSDT: 0 points
+2026-01-08 08:38:53,985 - scalper - INFO - log:205 - ⚠️  Low price buffer for ETHUSDT: 0 points
+2026-01-08 08:38:53,987 - scalper - INFO - log:205 - ⚠️  Low price buffer for SOLUSDT: 0 points
+2026-01-08 08:38:59,186 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:38:59).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:39:00,123 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:39:00).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:39:00,571 - scalper - INFO - log:205 - ⚠️  Low price buffer for BTCUSDT: 0 points
+2026-01-08 08:39:00,582 - scalper - INFO - log:205 - ⚠️  Low price buffer for ETHUSDT: 0 points
+2026-01-08 08:39:00,582 - scalper - INFO - log:205 - ⚠️  Low price buffer for SOLUSDT: 0 points
+2026-01-08 08:39:05,847 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:39:05).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:39:06,742 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:39:06).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:39:06,743 - scalper - INFO - log_performance:140 - PERFORMANCE - ALL (5min): emergency_stop: 0.00, open_positions: 0.00, daily_pnl: 0.00, daily_trades: 0.00, win_rate: 0.00, total_trades: 0.00, positions: [], total_pnl: 0.00
+2026-01-08 08:39:07,112 - scalper - INFO - log:205 - ⚠️  Low price buffer for BTCUSDT: 0 points
+2026-01-08 08:39:07,112 - scalper - INFO - log:205 - ⚠️  Low price buffer for ETHUSDT: 0 points
+2026-01-08 08:39:07,112 - scalper - INFO - log:205 - ⚠️  Low price buffer for SOLUSDT: 0 points
+2026-01-08 08:39:12,351 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:39:12).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:39:13,238 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:39:13).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:39:13,615 - scalper - INFO - log:205 - ⚠️  Low price buffer for BTCUSDT: 0 points
+2026-01-08 08:39:13,615 - scalper - INFO - log:205 - ⚠️  Low price buffer for ETHUSDT: 0 points
+2026-01-08 08:39:13,615 - scalper - INFO - log:205 - ⚠️  Low price buffer for SOLUSDT: 0 points
+2026-01-08 08:39:18,856 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:39:18).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:39:19,812 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:39:19).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:39:20,180 - scalper - INFO - log:205 - ⚠️  Low price buffer for BTCUSDT: 0 points
+2026-01-08 08:39:20,181 - scalper - INFO - log:205 - ⚠️  Low price buffer for ETHUSDT: 0 points
+2026-01-08 08:39:20,181 - scalper - INFO - log:205 - ⚠️  Low price buffer for SOLUSDT: 0 points
+2026-01-08 08:39:25,602 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:39:25).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:39:26,333 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:39:26).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:39:26,716 - scalper - INFO - log:205 - ⚠️  Low price buffer for BTCUSDT: 0 points
+2026-01-08 08:39:26,716 - scalper - INFO - log:205 - ⚠️  Low price buffer for ETHUSDT: 0 points
+2026-01-08 08:39:26,716 - scalper - INFO - log:205 - ⚠️  Low price buffer for SOLUSDT: 0 points
+2026-01-08 08:39:32,309 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:39:32).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:39:32,992 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:39:32).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:39:33,690 - scalper - INFO - log:205 - ⚠️  Low price buffer for BTCUSDT: 0 points
+2026-01-08 08:39:33,690 - scalper - INFO - log:205 - ⚠️  Low price buffer for ETHUSDT: 0 points
+2026-01-08 08:39:33,690 - scalper - INFO - log:205 - ⚠️  Low price buffer for SOLUSDT: 0 points
+2026-01-08 08:39:38,808 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:39:38).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:39:39,878 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:39:39).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:39:40,254 - scalper - INFO - log:205 - ⚠️  Low price buffer for BTCUSDT: 0 points
+2026-01-08 08:39:40,254 - scalper - INFO - log:205 - ⚠️  Low price buffer for ETHUSDT: 0 points
+2026-01-08 08:39:40,255 - scalper - INFO - log:205 - ⚠️  Low price buffer for SOLUSDT: 0 points
+2026-01-08 08:39:45,492 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:39:45).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:39:46,402 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:39:46).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:39:46,780 - scalper - INFO - log:205 - ⚠️  Low price buffer for BTCUSDT: 0 points
+2026-01-08 08:39:46,780 - scalper - INFO - log:205 - ⚠️  Low price buffer for ETHUSDT: 0 points
+2026-01-08 08:39:46,780 - scalper - INFO - log:205 - ⚠️  Low price buffer for SOLUSDT: 0 points
+2026-01-08 08:39:52,342 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:39:52).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:39:52,896 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:39:52).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:39:53,272 - scalper - INFO - log:205 - ⚠️  Low price buffer for BTCUSDT: 0 points
+2026-01-08 08:39:53,272 - scalper - INFO - log:205 - ⚠️  Low price buffer for ETHUSDT: 0 points
+2026-01-08 08:39:53,272 - scalper - INFO - log:205 - ⚠️  Low price buffer for SOLUSDT: 0 points
+2026-01-08 08:39:59,328 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:39:59).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:39:59,702 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:39:59).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:40:00,070 - scalper - INFO - log:205 - ⚠️  Low price buffer for BTCUSDT: 0 points
+2026-01-08 08:40:00,071 - scalper - INFO - log:205 - ⚠️  Low price buffer for ETHUSDT: 0 points
+2026-01-08 08:40:00,071 - scalper - INFO - log:205 - ⚠️  Low price buffer for SOLUSDT: 0 points
+2026-01-08 08:40:05,835 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:40:05).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:40:06,262 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:40:06).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:40:06,649 - scalper - INFO - log:205 - ⚠️  Low price buffer for BTCUSDT: 0 points
+2026-01-08 08:40:06,650 - scalper - INFO - log:205 - ⚠️  Low price buffer for ETHUSDT: 0 points
+2026-01-08 08:40:06,650 - scalper - INFO - log:205 - ⚠️  Low price buffer for SOLUSDT: 0 points
+2026-01-08 08:40:12,407 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:40:12).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:40:12,801 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:40:12).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:40:13,171 - scalper - INFO - log:205 - ⚠️  Low price buffer for BTCUSDT: 0 points
+2026-01-08 08:40:13,172 - scalper - INFO - log:205 - ⚠️  Low price buffer for ETHUSDT: 0 points
+2026-01-08 08:40:13,172 - scalper - INFO - log:205 - ⚠️  Low price buffer for SOLUSDT: 0 points
+2026-01-08 08:40:18,963 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:40:18).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:40:19,325 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:40:19).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:40:19,710 - scalper - INFO - log:205 - ⚠️  Low price buffer for BTCUSDT: 0 points
+2026-01-08 08:40:19,710 - scalper - INFO - log:205 - ⚠️  Low price buffer for ETHUSDT: 0 points
+2026-01-08 08:40:19,711 - scalper - INFO - log:205 - ⚠️  Low price buffer for SOLUSDT: 0 points
+2026-01-08 08:40:25,470 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:40:25).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:40:25,835 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:40:25).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 08:40:26,222 - scalper - INFO - log:205 - ⚠️  Low price buffer for BTCUSDT: 0 points
+2026-01-08 08:40:26,222 - scalper - INFO - log:205 - ⚠️  Low price buffer for ETHUSDT: 0 points
+2026-01-08 08:40:26,222 - scalper - INFO - log:205 - ⚠️  Low price buffer for SOLUSDT: 0 points
+2026-01-08 09:18:16,857 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/position/list?category=linear (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7fa8c7dadbe0>: Failed to resolve 'api.bybit.com' ([Errno -3] Temporary failure in name resolution)"))
+2026-01-08 09:18:16,925 - scalper - INFO - log_performance:140 - PERFORMANCE - ALL (5min): emergency_stop: 0.00, open_positions: 0.00, daily_pnl: 0.00, daily_trades: 0.00, win_rate: 0.00, total_trades: 0.00, positions: [], total_pnl: 0.00
+2026-01-08 09:18:17,152 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/position/list?category=linear (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7f87b3572900>: Failed to resolve 'api.bybit.com' ([Errno -3] Temporary failure in name resolution)"))
+2026-01-08 09:18:17,152 - scalper - INFO - log_performance:140 - PERFORMANCE - ALL (5min): emergency_stop: 0.00, open_positions: 0.00, daily_pnl: 0.00, daily_trades: 0.00, win_rate: 0.00, total_trades: 0.00, positions: [], total_pnl: 0.00
+2026-01-08 09:18:20,913 - scalper - INFO - log:205 - ⚠️  Low price buffer for BTCUSDT: 0 points
+2026-01-08 09:18:20,913 - scalper - INFO - log:205 - ⚠️  Low price buffer for ETHUSDT: 0 points
+2026-01-08 09:18:20,913 - scalper - INFO - log:205 - ⚠️  Low price buffer for SOLUSDT: 0 points
+2026-01-08 09:18:27,355 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:18:27).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 09:18:27,661 - scalper - INFO - log:205 - ⚠️  Low price buffer for BTCUSDT: 0 points
+2026-01-08 09:18:27,661 - scalper - INFO - log:205 - ⚠️  Low price buffer for ETHUSDT: 0 points
+2026-01-08 09:18:27,661 - scalper - INFO - log:205 - ⚠️  Low price buffer for SOLUSDT: 0 points
+2026-01-08 09:18:27,775 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:18:27).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 09:18:33,629 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:18:33).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 09:18:33,942 - scalper - INFO - log:205 - ⚠️  Low price buffer for BTCUSDT: 0 points
+2026-01-08 09:18:33,942 - scalper - INFO - log:205 - ⚠️  Low price buffer for ETHUSDT: 0 points
+2026-01-08 09:18:33,942 - scalper - INFO - log:205 - ⚠️  Low price buffer for SOLUSDT: 0 points
+2026-01-08 09:18:34,384 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:18:34).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 09:18:39,888 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:18:39).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 09:18:40,197 - scalper - INFO - log:205 - ⚠️  Low price buffer for BTCUSDT: 0 points
+2026-01-08 09:18:40,198 - scalper - INFO - log:205 - ⚠️  Low price buffer for ETHUSDT: 0 points
+2026-01-08 09:18:40,198 - scalper - INFO - log:205 - ⚠️  Low price buffer for SOLUSDT: 0 points
+2026-01-08 09:18:40,635 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:18:40).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 09:18:46,160 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:18:46).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 09:18:46,478 - scalper - INFO - log:205 - ⚠️  Low price buffer for BTCUSDT: 0 points
+2026-01-08 09:18:46,478 - scalper - INFO - log:205 - ⚠️  Low price buffer for ETHUSDT: 0 points
+2026-01-08 09:18:46,479 - scalper - INFO - log:205 - ⚠️  Low price buffer for SOLUSDT: 0 points
+2026-01-08 09:18:46,923 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:18:46).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 09:18:52,447 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:18:52).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 09:18:52,763 - scalper - INFO - log:205 - ⚠️  Low price buffer for BTCUSDT: 0 points
+2026-01-08 09:18:52,763 - scalper - INFO - log:205 - ⚠️  Low price buffer for ETHUSDT: 0 points
+2026-01-08 09:18:52,764 - scalper - INFO - log:205 - ⚠️  Low price buffer for SOLUSDT: 0 points
+2026-01-08 09:18:53,247 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:18:53).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 09:18:58,713 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:18:58).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 09:18:59,036 - scalper - INFO - log:205 - ⚠️  Low price buffer for BTCUSDT: 0 points
+2026-01-08 09:18:59,036 - scalper - INFO - log:205 - ⚠️  Low price buffer for ETHUSDT: 0 points
+2026-01-08 09:18:59,037 - scalper - INFO - log:205 - ⚠️  Low price buffer for SOLUSDT: 0 points
+2026-01-08 09:18:59,869 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:18:59).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 09:19:04,983 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:19:04).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 09:19:05,321 - scalper - INFO - log:205 - ⚠️  Low price buffer for BTCUSDT: 0 points
+2026-01-08 09:19:05,322 - scalper - INFO - log:205 - ⚠️  Low price buffer for ETHUSDT: 0 points
+2026-01-08 09:19:05,322 - scalper - INFO - log:205 - ⚠️  Low price buffer for SOLUSDT: 0 points
+2026-01-08 09:19:06,149 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:19:06).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 09:19:11,307 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:19:11).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 09:19:11,621 - scalper - INFO - log:205 - ⚠️  Low price buffer for BTCUSDT: 0 points
+2026-01-08 09:19:11,621 - scalper - INFO - log:205 - ⚠️  Low price buffer for ETHUSDT: 0 points
+2026-01-08 09:19:11,621 - scalper - INFO - log:205 - ⚠️  Low price buffer for SOLUSDT: 0 points
+2026-01-08 09:19:12,464 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:19:12).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 09:19:17,567 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:19:17).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 09:19:17,875 - scalper - INFO - log:205 - ⚠️  Low price buffer for BTCUSDT: 0 points
+2026-01-08 09:19:17,875 - scalper - INFO - log:205 - ⚠️  Low price buffer for ETHUSDT: 0 points
+2026-01-08 09:19:17,875 - scalper - INFO - log:205 - ⚠️  Low price buffer for SOLUSDT: 0 points
+2026-01-08 09:19:18,735 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:19:18).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 09:19:23,898 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:19:23).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 09:19:24,249 - scalper - INFO - log:205 - ⚠️  Low price buffer for BTCUSDT: 0 points
+2026-01-08 09:19:24,249 - scalper - INFO - log:205 - ⚠️  Low price buffer for ETHUSDT: 0 points
+2026-01-08 09:19:24,250 - scalper - INFO - log:205 - ⚠️  Low price buffer for SOLUSDT: 0 points
+2026-01-08 09:19:25,033 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:19:25).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 09:19:30,217 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:19:30).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 09:19:30,551 - scalper - INFO - log:205 - ⚠️  Low price buffer for BTCUSDT: 0 points
+2026-01-08 09:19:30,551 - scalper - INFO - log:205 - ⚠️  Low price buffer for ETHUSDT: 0 points
+2026-01-08 09:19:30,552 - scalper - INFO - log:205 - ⚠️  Low price buffer for SOLUSDT: 0 points
+2026-01-08 09:19:31,983 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:19:31).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 09:19:36,549 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:19:36).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 09:19:36,882 - scalper - INFO - log:205 - ⚠️  Low price buffer for BTCUSDT: 0 points
+2026-01-08 09:19:36,882 - scalper - INFO - log:205 - ⚠️  Low price buffer for ETHUSDT: 0 points
+2026-01-08 09:19:36,882 - scalper - INFO - log:205 - ⚠️  Low price buffer for SOLUSDT: 0 points
+2026-01-08 09:19:38,289 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:19:38).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 09:19:42,883 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:19:42).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 09:19:43,200 - scalper - INFO - log:205 - ⚠️  Low price buffer for BTCUSDT: 0 points
+2026-01-08 09:19:43,201 - scalper - INFO - log:205 - ⚠️  Low price buffer for ETHUSDT: 0 points
+2026-01-08 09:19:43,201 - scalper - INFO - log:205 - ⚠️  Low price buffer for SOLUSDT: 0 points
+2026-01-08 09:19:44,959 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:19:44).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 09:19:49,179 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:19:49).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 09:19:49,815 - scalper - INFO - log:205 - ⚠️  Low price buffer for BTCUSDT: 0 points
+2026-01-08 09:19:49,815 - scalper - INFO - log:205 - ⚠️  Low price buffer for ETHUSDT: 0 points
+2026-01-08 09:19:49,815 - scalper - INFO - log:205 - ⚠️  Low price buffer for SOLUSDT: 0 points
+2026-01-08 09:19:51,268 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:19:51).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 09:19:56,099 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:19:56).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 09:19:56,432 - scalper - INFO - log:205 - ⚠️  Low price buffer for BTCUSDT: 0 points
+2026-01-08 09:19:56,432 - scalper - INFO - log:205 - ⚠️  Low price buffer for ETHUSDT: 0 points
+2026-01-08 09:19:56,432 - scalper - INFO - log:205 - ⚠️  Low price buffer for SOLUSDT: 0 points
+2026-01-08 09:19:57,589 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:19:57).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 09:20:02,381 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:20:02).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 09:20:02,695 - scalper - INFO - log:205 - ⚠️  Low price buffer for BTCUSDT: 0 points
+2026-01-08 09:20:02,696 - scalper - INFO - log:205 - ⚠️  Low price buffer for ETHUSDT: 0 points
+2026-01-08 09:20:02,696 - scalper - INFO - log:205 - ⚠️  Low price buffer for SOLUSDT: 0 points
+2026-01-08 09:20:03,432 - scalper - INFO - log:205 - 🛑 Shutdown signal received
+2026-01-08 09:20:03,434 - scalper - INFO - log:205 - 🛑 Shutdown signal received
+2026-01-08 09:20:03,854 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:20:03).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 09:20:08,654 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:20:08).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 09:20:09,284 - scalper - INFO - log:205 - ⚠️  Low price buffer for BTCUSDT: 0 points
+2026-01-08 09:20:09,286 - scalper - INFO - log:205 - ⚠️  Low price buffer for ETHUSDT: 0 points
+2026-01-08 09:20:09,287 - scalper - INFO - log:205 - ⚠️  Low price buffer for SOLUSDT: 0 points
+2026-01-08 09:20:10,120 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:20:10).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 09:20:15,315 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:20:15).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 09:20:15,631 - scalper - INFO - log:205 - ⚠️  Low price buffer for BTCUSDT: 0 points
+2026-01-08 09:20:15,632 - scalper - INFO - log:205 - ⚠️  Low price buffer for ETHUSDT: 0 points
+2026-01-08 09:20:15,632 - scalper - INFO - log:205 - ⚠️  Low price buffer for SOLUSDT: 0 points
+2026-01-08 09:20:16,417 - scalper - ERROR - log_error:125 - POSITION_CHECK: Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:20:16).
+Request → GET https://api.bybit.com/v5/position/list: category=linear.
+2026-01-08 09:33:54,347 - scalper - INFO - log:205 - 🚀 Starting FastAPI server for Bybit Scalping Bot
+2026-01-08 09:38:22,572 - scalper - INFO - log:205 - 🚀 Starting FastAPI server for Bybit Scalping Bot
+2026-01-08 09:39:30,629 - scalper - INFO - log:205 - 🚀 Started trading session for BTCUSDT (18h duration)
+2026-01-08 09:39:30,631 - scalper - INFO - log:205 - 🚀 Starting trading session for BTCUSDT (Duration: 18h)
+2026-01-08 10:39:14,500 - scalper - INFO - log:205 - 🛑 Trade monitoring stopped
+2026-01-08 10:39:15,586 - scalper - INFO - log:205 - 🛑 Stopped trading for BTCUSDT

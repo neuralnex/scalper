@@ -1,0 +1,21 @@
+python-dotenv
+pybit
+pandas
+numpy
+pyyaml
+requests
+websockets
+asyncio
+ccxt
+ta
+plotly
+matplotlib
+seaborn
+scikit-learn
+fastapi
+uvicorn
+streamlit
+
+#34.252.42.193
+
+#ping -c 1 nexusbert-scalperbot.hf.space

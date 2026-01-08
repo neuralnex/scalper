@@ -1,0 +1,272 @@
+[
+  {
+    "timestamp": "2026-01-08T08:37:38.988990",
+    "type": "position_check",
+    "message": "Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:37:38).\nRequest \u2192 GET https://api.bybit.com/v5/position/list: category=linear.",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-01-08T08:37:45.564716",
+    "type": "position_check",
+    "message": "Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:37:45).\nRequest \u2192 GET https://api.bybit.com/v5/position/list: category=linear.",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-01-08T08:37:52.709415",
+    "type": "position_check",
+    "message": "Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:37:52).\nRequest \u2192 GET https://api.bybit.com/v5/position/list: category=linear.",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-01-08T08:37:59.344576",
+    "type": "position_check",
+    "message": "Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:37:59).\nRequest \u2192 GET https://api.bybit.com/v5/position/list: category=linear.",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-01-08T08:38:05.892083",
+    "type": "position_check",
+    "message": "Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:38:05).\nRequest \u2192 GET https://api.bybit.com/v5/position/list: category=linear.",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-01-08T08:38:12.476775",
+    "type": "position_check",
+    "message": "Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:38:12).\nRequest \u2192 GET https://api.bybit.com/v5/position/list: category=linear.",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-01-08T08:38:19.571827",
+    "type": "position_check",
+    "message": "Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:38:19).\nRequest \u2192 GET https://api.bybit.com/v5/position/list: category=linear.",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-01-08T08:38:26.173805",
+    "type": "position_check",
+    "message": "Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:38:26).\nRequest \u2192 GET https://api.bybit.com/v5/position/list: category=linear.",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-01-08T08:38:32.720932",
+    "type": "position_check",
+    "message": "Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:38:32).\nRequest \u2192 GET https://api.bybit.com/v5/position/list: category=linear.",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-01-08T08:38:39.330812",
+    "type": "position_check",
+    "message": "Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:38:39).\nRequest \u2192 GET https://api.bybit.com/v5/position/list: category=linear.",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-01-08T08:38:45.991815",
+    "type": "position_check",
+    "message": "Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:38:45).\nRequest \u2192 GET https://api.bybit.com/v5/position/list: category=linear.",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-01-08T08:38:52.621013",
+    "type": "position_check",
+    "message": "Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:38:52).\nRequest \u2192 GET https://api.bybit.com/v5/position/list: category=linear.",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-01-08T08:38:59.185389",
+    "type": "position_check",
+    "message": "Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:38:59).\nRequest \u2192 GET https://api.bybit.com/v5/position/list: category=linear.",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-01-08T08:39:05.774305",
+    "type": "position_check",
+    "message": "Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:39:05).\nRequest \u2192 GET https://api.bybit.com/v5/position/list: category=linear.",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-01-08T08:39:12.350832",
+    "type": "position_check",
+    "message": "Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:39:12).\nRequest \u2192 GET https://api.bybit.com/v5/position/list: category=linear.",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-01-08T08:39:18.855515",
+    "type": "position_check",
+    "message": "Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:39:18).\nRequest \u2192 GET https://api.bybit.com/v5/position/list: category=linear.",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-01-08T08:39:25.602026",
+    "type": "position_check",
+    "message": "Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:39:25).\nRequest \u2192 GET https://api.bybit.com/v5/position/list: category=linear.",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-01-08T08:39:32.308813",
+    "type": "position_check",
+    "message": "Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:39:32).\nRequest \u2192 GET https://api.bybit.com/v5/position/list: category=linear.",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-01-08T08:39:38.808382",
+    "type": "position_check",
+    "message": "Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:39:38).\nRequest \u2192 GET https://api.bybit.com/v5/position/list: category=linear.",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-01-08T08:39:45.490647",
+    "type": "position_check",
+    "message": "Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:39:45).\nRequest \u2192 GET https://api.bybit.com/v5/position/list: category=linear.",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-01-08T08:39:52.341720",
+    "type": "position_check",
+    "message": "Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:39:52).\nRequest \u2192 GET https://api.bybit.com/v5/position/list: category=linear.",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-01-08T08:39:59.324708",
+    "type": "position_check",
+    "message": "Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:39:59).\nRequest \u2192 GET https://api.bybit.com/v5/position/list: category=linear.",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-01-08T08:40:05.833493",
+    "type": "position_check",
+    "message": "Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:40:05).\nRequest \u2192 GET https://api.bybit.com/v5/position/list: category=linear.",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-01-08T08:40:12.406886",
+    "type": "position_check",
+    "message": "Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:40:12).\nRequest \u2192 GET https://api.bybit.com/v5/position/list: category=linear.",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-01-08T08:40:18.962761",
+    "type": "position_check",
+    "message": "Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:40:18).\nRequest \u2192 GET https://api.bybit.com/v5/position/list: category=linear.",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-01-08T08:40:25.469095",
+    "type": "position_check",
+    "message": "Error checking positions: Missing some parameters that must be filled in, symbol or settleCoin (ErrCode: 10001) (ErrTime: 14:40:25).\nRequest \u2192 GET https://api.bybit.com/v5/position/list: category=linear.",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-01-08T09:18:16.855872",
+    "type": "position_check",
+    "message": "Error checking positions: HTTPSConnectionPool(host='api.bybit.com', port=443): Max retries exceeded with url: /v5/position/list?category=linear (Caused by NameResolutionError(\"<urllib3.connection.HTTPSConnection object at 0x7fa8c7dadbe0>: Failed to resolve 'api.bybit.com' ([Errno -3] Temporary failure in name resolution)\"))",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-01-08T09:18:27.774079",
+    "type": "position_check",
+    "message": "Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:18:27).\nRequest \u2192 GET https://api.bybit.com/v5/position/list: category=linear.",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-01-08T09:18:34.383041",
+    "type": "position_check",
+    "message": "Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:18:34).\nRequest \u2192 GET https://api.bybit.com/v5/position/list: category=linear.",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-01-08T09:18:40.634319",
+    "type": "position_check",
+    "message": "Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:18:40).\nRequest \u2192 GET https://api.bybit.com/v5/position/list: category=linear.",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-01-08T09:18:46.921983",
+    "type": "position_check",
+    "message": "Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:18:46).\nRequest \u2192 GET https://api.bybit.com/v5/position/list: category=linear.",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-01-08T09:18:53.245499",
+    "type": "position_check",
+    "message": "Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:18:53).\nRequest \u2192 GET https://api.bybit.com/v5/position/list: category=linear.",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-01-08T09:18:59.867702",
+    "type": "position_check",
+    "message": "Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:18:59).\nRequest \u2192 GET https://api.bybit.com/v5/position/list: category=linear.",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-01-08T09:19:06.148693",
+    "type": "position_check",
+    "message": "Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:19:06).\nRequest \u2192 GET https://api.bybit.com/v5/position/list: category=linear.",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-01-08T09:19:12.462576",
+    "type": "position_check",
+    "message": "Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:19:12).\nRequest \u2192 GET https://api.bybit.com/v5/position/list: category=linear.",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-01-08T09:19:18.734882",
+    "type": "position_check",
+    "message": "Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:19:18).\nRequest \u2192 GET https://api.bybit.com/v5/position/list: category=linear.",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-01-08T09:19:25.030983",
+    "type": "position_check",
+    "message": "Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:19:25).\nRequest \u2192 GET https://api.bybit.com/v5/position/list: category=linear.",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-01-08T09:19:31.982889",
+    "type": "position_check",
+    "message": "Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:19:31).\nRequest \u2192 GET https://api.bybit.com/v5/position/list: category=linear.",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-01-08T09:19:38.288181",
+    "type": "position_check",
+    "message": "Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:19:38).\nRequest \u2192 GET https://api.bybit.com/v5/position/list: category=linear.",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-01-08T09:19:44.958179",
+    "type": "position_check",
+    "message": "Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:19:44).\nRequest \u2192 GET https://api.bybit.com/v5/position/list: category=linear.",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-01-08T09:19:51.266450",
+    "type": "position_check",
+    "message": "Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:19:51).\nRequest \u2192 GET https://api.bybit.com/v5/position/list: category=linear.",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-01-08T09:19:57.588008",
+    "type": "position_check",
+    "message": "Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:19:57).\nRequest \u2192 GET https://api.bybit.com/v5/position/list: category=linear.",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-01-08T09:20:03.853308",
+    "type": "position_check",
+    "message": "Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:20:03).\nRequest \u2192 GET https://api.bybit.com/v5/position/list: category=linear.",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-01-08T09:20:10.119147",
+    "type": "position_check",
+    "message": "Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:20:10).\nRequest \u2192 GET https://api.bybit.com/v5/position/list: category=linear.",
+    "details": {}
+  },
+  {
+    "timestamp": "2026-01-08T09:20:16.416108",
+    "type": "position_check",
+    "message": "Error checking positions: Unmatched IP, please check your API key's bound IP addresses. (ErrCode: 10010) (ErrTime: 15:20:16).\nRequest \u2192 GET https://api.bybit.com/v5/position/list: category=linear.",
+    "details": {}
+  }
+]
